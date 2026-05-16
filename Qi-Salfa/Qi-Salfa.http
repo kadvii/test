@@ -1,0 +1,6 @@
+@Qi_Salfa_HostAddress = http://localhost:5082
+
+GET {{Qi_Salfa_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
